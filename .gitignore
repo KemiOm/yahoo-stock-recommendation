@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+
+# Dataset cache (rebuilt with build_dataset_with_features(..., force_rebuild=True))
+*.pkl
+
+# OS
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
